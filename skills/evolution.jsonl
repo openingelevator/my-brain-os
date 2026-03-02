@@ -1,0 +1,2 @@
+{"date": "2026-03-02", "type": "init", "summary": "模块初始化", "changed_files": [], "reason": "Brain OS 初始化"}
+{"date": "2026-03-02", "type": "add", "summary": "新增 write-zhihu-blog 技能", "changed_files": ["skills/write-zhihu-blog.md"], "reason": "支持知乎技术博客写作场景"}

@@ -1,0 +1,24 @@
+# 目标体系
+
+year: 2026
+
+annual_goals:
+  - area: TODO（例：事业）
+    goal: TODO
+    key_results:
+      - TODO
+
+  - area: TODO（例：健康）
+    goal: TODO
+    key_results:
+      - TODO
+
+quarterly_focus:
+  q1: TODO
+  q2: TODO
+  q3: TODO
+  q4: TODO
+
+not_to_do:
+  # 今年明确不做的事
+  - TODO

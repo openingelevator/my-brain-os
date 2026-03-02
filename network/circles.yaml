@@ -1,0 +1,17 @@
+# 关系圈配置
+
+circles:
+  核心:
+    description: 最重要的 5-10 人，定期深度联系
+    cadence: 每月
+
+  重要:
+    description: 值得保持联系的人，有需要时联系
+    cadence: 每季度
+
+  普通:
+    description: 认识但不常来往的人
+    cadence: 每年
+
+relationship_goals:
+  - TODO：你希望在人脉方面实现什么

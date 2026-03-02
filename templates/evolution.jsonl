@@ -1,0 +1,2 @@
+{"date": "2026-03-02", "type": "init", "summary": "模块初始化", "changed_files": [], "reason": "Brain OS 初始化"}
+{"date": "2026-03-02", "type": "add", "summary": "新增 zhihu-blog 模板", "changed_files": ["templates/zhihu-blog.md"], "reason": "匹配知乎内容风格"}

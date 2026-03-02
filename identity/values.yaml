@@ -1,0 +1,16 @@
+# 个人价值观
+# 填写你最重视的 5-7 个价值观，以及对你意味着什么
+
+core_values:
+  - name: TODO（例：诚实）
+    meaning: TODO（这个价值观对你的具体含义）
+
+  - name: TODO
+    meaning: TODO
+
+non_negotiables:
+  # 你绝对不会做的事
+  - TODO
+
+life_philosophy: |
+  TODO：用一段话描述你的人生哲学
